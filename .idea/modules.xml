@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Afleveringsopgave/Afleveringsopgave.iml" filepath="$PROJECT_DIR$/Afleveringsopgave/Afleveringsopgave.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DAOS-Project.iml" filepath="$PROJECT_DIR$/DAOS-Project.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L06-JDBC/L06-JDBC.iml" filepath="$PROJECT_DIR$/L06-JDBC/L06-JDBC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L09-Miniprojekt/L09-Miniprojekt.iml" filepath="$PROJECT_DIR$/L09-Miniprojekt/L09-Miniprojekt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L15-Processer/L15-Processer.iml" filepath="$PROJECT_DIR$/L15-Processer/L15-Processer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/L16-Threads/L16-Threads.iml" filepath="$PROJECT_DIR$/L16-Threads/L16-Threads.iml" />
+    </modules>
+  </component>
+</project>
